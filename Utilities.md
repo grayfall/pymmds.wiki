@@ -1,6 +1,6 @@
 Some utility functions to make your life easier
 
-    read_dm(path:str, sep:str='\t') -> pandas.core.frame.DataFrame
+    mmds.read_dm(path:str, sep:str='\t') -> pandas.core.frame.DataFrame
         Read a distance matrix. The first row and column are used as column and row
         indices respectively. The function can parse both active and supplementary
         DMs and the results are readily compatible with `Space.__init__` and 
