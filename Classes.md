@@ -21,12 +21,6 @@ There is only one class lightweight class implementing all the MDS logic
      |  ----------------------------------------------------------------------
      |  Data descriptors defined here:
      |  
-     |  __dict__
-     |      dictionary for instance variables (if defined)
-     |  
-     |  __weakref__
-     |      list of weak references to the object (if defined)
-     |  
      |  active
      |      Active samples's coordinates.
      |      :return: a pandas data frame with coordinates of active samples,
