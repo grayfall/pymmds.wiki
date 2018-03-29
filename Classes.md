@@ -3,13 +3,13 @@ There is only one class lightweight class implementing all the MDS logic
     class mmds.Space
      |  Methods defined here:
      |  
-     |  __init__(self, dm:pandas.core.frame.DataFrame)
+     |  __init__(self, dm: pandas.DataFrame)
      |      Initialise the Space and calculate active samples' positions.
      |      The DM must be strictly finite, real and symmetric. It's index must be
      |      equal to its keys.
      |      :param dm: a metric distance matrix
      |  
-     |  project(self, dm:pandas.core.frame.DataFrame) -> pandas.core.frame.DataFrame
+     |  project(self, dm: pandas.DataFrame) -> pandas.DataFrame
      |      Project supplementary samples onto the Space. The DM must be strictly
      |      finite and real. There should be a column for each active sample.
      |      :param dm: a metric distance matrix
