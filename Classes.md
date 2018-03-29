@@ -1,6 +1,6 @@
 There is only one class lightweight class implementing all the MDS logic
 
-    class Space(builtins.object)
+    class mmds.Space(builtins.object)
      |  Methods defined here:
      |  
      |  __init__(self, dm:pandas.core.frame.DataFrame)
